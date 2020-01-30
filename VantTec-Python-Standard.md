@@ -234,17 +234,17 @@ Comment before class only if it not descriptive
 ### Functions Comments
 
     '''
-    ---------------------------------------------------------
-    @name:
+       ---------------------------------------------------------
+       @name:
 
-    @brief:
+       @brief:
 
-    @param     a[in]:  describe 
+       @param     a[in]:  describe 
 
                b[out]: describe
-
-    @return
-    ---------------------------------------------------------
+ 
+      @return
+      ---------------------------------------------------------
     '''
 
 ***
