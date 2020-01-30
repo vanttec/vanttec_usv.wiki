@@ -139,7 +139,7 @@ Example:
 
 `Example: int bouy_red `
 
-### For variables in classes end man with underscore
+### For variables in classes end name with underscore
 `Example:  int bouy_`
 
 ### Constant naming
@@ -155,6 +155,17 @@ Use instead:
 * constants
 * inline functions
 * enum 
+
+## White spaces in expressions and statements
+Avoid extraneous white space in the following situations:
+
+* Avoid inside parenthesis, braces or brackets
+
+`YES              Foo (a[0],(x+y))`
+
+`NO               Foo ( a[ 0 ] , ( x + y ) ) `
+
+
 
 
  ## COMMENTS
