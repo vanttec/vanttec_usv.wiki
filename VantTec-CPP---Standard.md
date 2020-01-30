@@ -73,10 +73,8 @@ Otherwise on nested loops variables must be declare before the loop
     Example:
 
 `int temp1=0;`
-
 `int temp2 =0;`
-
-`        while (temp < range ){`
+       `while (temp < range ){`
 
             `while(temp2 < range2){`
 
@@ -84,7 +82,7 @@ Otherwise on nested loops variables must be declare before the loop
 
                 `}`
 
-            `temp1++;`
+           `temp1++;`
 
         `}`
 
@@ -171,8 +169,8 @@ Comments at the beginning of files
 @e-mail:
 @brief:
 @version:
-Copyright 
-All right Reserved       or     Open Source (it will depend on the project)
+ 
+
 */
 
 ### Class Comments
@@ -196,10 +194,11 @@ Number of characters per line : 80
 
 If you use Visual Studio Code as your code editor, you can add a vertical line into your screen, so you can see where your line should end.
 Just go to File >> Preferences >> Settings >> search for Editor:Rulers and in the json file just paste this:
-"editor.rulers": [120]
+
+"editor.rulers": [80]
 
 Now you have a nice vertical line
 
 Class vs Structs:
 Use a struct only for passive objects that carry data; everything else is a class
-# ## ### 
+
