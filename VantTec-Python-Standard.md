@@ -196,5 +196,14 @@ Modules that are designed for use via from M import * should use the __all__ mec
 ### Functions and Method Arguments
 * Always use `self` for the first argument to instance methods
 * Always use `cls` for the first argument to class methods
-    * More info about this here
+    * More info about this [here](https://realpython.com/instance-class-and-static-methods-demystified/)
+
+### Method Names and Instance Variables
+* Use lowercase_and_underscores
+* Use one leading underscore only for non-public methods and instance variables.
+* To avoid name clashes with subclasses, use two leading underscores to invoke Python's name mangling rules.
+   * Python mangles these names with the class name: if class Foo has an attribute named __a, it cannot be accessed by Foo.__a. (An insistent user could still gain access by calling Foo._Foo__a.) Generally, double leading underscores should be used only to avoid name conflicts with attributes in classes designed to be subclassed.
+
+### Constants
+CAPITAL_LETTERS_AND_UNDERSCORES
 
