@@ -267,11 +267,11 @@ It is bad practice to have two disjointed statements on the same line of code
     if cond1 and cond2:
         # do something
 
-## Unpacking
+### Unpacking
 If you know the length of a list or tuple, you can assign names to its elements with unpacking. For example, since enumerate() will provide a tuple of two elements for each item in list:
 
 
-## Searching for an item in a collection
+### Searching for an item in a collection
 
 Use sets or dictionaries instead of lists in cases where:
 * The collection will contain a large number of items
@@ -279,3 +279,6 @@ Use sets or dictionaries instead of lists in cases where:
 * You do not have duplicate items.
 
     s = set([´s´])
+
+
+* Use `''.join()` instead of the normal concatenation `'hola' + 'mundo'`
