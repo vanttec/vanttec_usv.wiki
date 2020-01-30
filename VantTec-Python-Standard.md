@@ -255,7 +255,27 @@ Comment before class only if it not descriptive
 
     */
 
-## MORE TIPS
+***
+
+## More Tips
 One statement per line
 It is bad practice to have two disjointed statements on the same line of code
 
+    cond1 = <Complex comparison>
+    cond2 = <Complex comparison>
+
+    if cond1 and cond2:
+        # do something
+
+## Unpacking
+If you know the length of a list or tuple, you can assign names to its elements with unpacking. For example, since enumerate() will provide a tuple of two elements for each item in list:
+
+
+## Searching for an item in a collection
+
+Use sets or dictionaries instead of lists in cases where:
+* The collection will contain a large number of items
+* You will be repeatedly searching for items in the collection
+* You do not have duplicate items.
+
+    s = set([´s´])
