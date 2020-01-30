@@ -67,12 +67,6 @@ If the length of a line is larger than 80 characters, try to use a “space + ba
         file_2.write(file_1.read())
 However, there could be some exceptions, like when dealing with ROS Topics, paths or similar.
 
-### ~ PRO TIP ~
-If you use Visual Studio Code as your code editor, you can add a vertical line into your screen, so you can see where your line should end.
-Just go to **File >> Preferences >> Settings >>** search for **Editor:Rulers** and in the json file just paste this:
-
-`"editor.rulers": [80]`
-
 ### Line Break
 `# Yes: easy to match operators with operands`
 
@@ -123,9 +117,12 @@ Files using ASCII (in Python 2) or UTF-8 (in Python 3) should not have an encodi
     1. When importing a class from a class `from Class import MyClass`
 
 ***
+
 ## String quotes
 In Python, double-quoted strings and single-quoted strings are the same, however, double quotes will only be used when dealing with paths and topics (ROS).
+
 ***
+
 ## Whitespace in expressions and statements
 * Avoid extraneous whitespace in the following situations:
 
@@ -196,18 +193,9 @@ Modules that are designed for use via from M import * should use the __all__ mec
 ### Functions and Method Arguments
 * Always use `self` for the first argument to instance methods
 * Always use `cls` for the first argument to class methods
-    * More info about this [here](https://realpython.com/instance-class-and-static-methods-demystified/)
+    * More info about this here
 
-### Method Names and Instance Variables
-* Use lowercase_and_underscores
-* Use one leading underscore only for non-public methods and instance variables.
-* To avoid name clashes with subclasses, use two leading underscores to invoke Python's name mangling rules.
-   * Python mangles these names with the class name: if class Foo has an attribute named __a, it cannot be accessed by Foo.__a. (An insistent user could still gain access by calling Foo._Foo__a.) Generally, double leading underscores should be used only to avoid name conflicts with attributes in classes designed to be subclassed.
 
-### Constants
-CAPITAL_LETTERS_AND_UNDERSCORES
-
-***
 
 ## Comments
 
@@ -258,7 +246,15 @@ Comment before class only if it not descriptive
 ***
 
 ## More Tips
-One statement per line
+
+If you use Visual Studio Code as your code editor, you can add a vertical line into your screen, so you can see where your line should end.
+Just go to **File >> Preferences >> Settings >>** search for **Editor:Rulers** and in the json file just paste this:
+
+`"editor.rulers": [80]`
+
+* Use `''.join()` instead of the normal concatenation `'hola' + 'mundo'`
+
+### One statement per line
 It is bad practice to have two disjointed statements on the same line of code
 
     cond1 = <Complex comparison>
@@ -267,18 +263,33 @@ It is bad practice to have two disjointed statements on the same line of code
     if cond1 and cond2:
         # do something
 
-### Unpacking
-If you know the length of a list or tuple, you can assign names to its elements with unpacking. For example, since enumerate() will provide a tuple of two elements for each item in list:
 
+### Create a length-N list of the same thing
+Use the Python list * operator:
+
+    four_name = [None] * 4
+
+### Create a length-N list of lists
+Because lists are mutable, the * operator (as above) will create a list of N references to the same list, which is not likely what you want. Instead, use a list comprehension:
+
+    four_lists = [[] for_in xrange(4)]
+
+### Create a string from a list
+A common idiom for creating strings is to use str.join() on an empty string.
+
+    letter = ['s', 'p', 'a', 'm']
+    word = a.join(letter)
 
 ### Searching for an item in a collection
-
 Use sets or dictionaries instead of lists in cases where:
 * The collection will contain a large number of items
 * You will be repeatedly searching for items in the collection
 * You do not have duplicate items.
 
-    s = set([´s´])
 
+       s = set(['s', 'p', 'a', 'm'])
 
-* Use `''.join()` instead of the normal concatenation `'hola' + 'mundo'`
+       l = set(['s', 'p', 'a', 'm'])
+
+       return 'p' in s   #faster set search
+       return 'p' in l 
