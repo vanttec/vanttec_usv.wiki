@@ -201,28 +201,31 @@ Modules that are designed for use via from M import * should use the __all__ mec
 
 Comments at the beginning of files
 
-    /*
+    '''
+    
+       ----------------------------------------------------------------------------------
 
-    @file :               file.cpp
+       @file :               file.cpp
 
-    @date:              Thu Dec 26, 2019
+       @date:              Thu Dec 26, 2019
+  
+       @date_modif:   Thu Dec 26, 2019
 
-    @date_modif:   Thu Dec 26, 2019
+       @author:           name
 
-    @author:           name
+       @e-mail:        
 
-    @e-mail:        
+       @co-author:      (If multiple co-authors, write the name and e-mail of each one)
 
-    @co-author:      (If multiple co-authors, write the name and e-mail of each one)
+       @e-mail:
 
-    @e-mail:
+       @brief:
 
-    @brief:
+       @version:
 
-    @version:
+       ----------------------------------------------------------------------------------
 
-
-    */
+    '''
 
 
 ### Class Comments
@@ -230,7 +233,8 @@ Comment before class only if it not descriptive
 
 ### Functions Comments
 
-    /*
+    '''
+    ---------------------------------------------------------
     @name:
 
     @brief:
@@ -240,8 +244,8 @@ Comment before class only if it not descriptive
                b[out]: describe
 
     @return
-
-    */
+    ---------------------------------------------------------
+    '''
 
 ***
 
