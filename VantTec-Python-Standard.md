@@ -207,3 +207,53 @@ Modules that are designed for use via from M import * should use the __all__ mec
 ### Constants
 CAPITAL_LETTERS_AND_UNDERSCORES
 
+## COMMENTS
+
+Comments at the beginning of files
+
+    /*
+
+    @file :               file.cpp
+
+    @date:              Thu Dec 26, 2019
+
+    @date_modif:   Thu Dec 26, 2019
+
+    @author:           name
+
+    @e-mail:        
+
+    @co-author:      (If multiple co-authors, write the name and e-mail of each one)
+
+    @e-mail:
+
+    @brief:
+
+    @version:
+
+
+    */
+
+
+### Class Comments
+Comment before class only if it not descriptive
+
+### Functions Comments
+
+    /*
+    @name:
+
+    @brief:
+
+    @param     a[in]:  describe 
+
+               b[out]: describe
+
+    @return
+
+    */
+
+## MORE TIPS
+One statement per line
+It is bad practice to have two disjointed statements on the same line of code
+
