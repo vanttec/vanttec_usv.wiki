@@ -1,6 +1,7 @@
 # **VANTTEC C++ STYLE GUIDE**
 
-To create this code standard, we took in consideration the Google C++ style guide. 
+To create this code standard, we took in consideration the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+
 For recommendations and modifications, please refer to Pedro Sánchez, Roberto Mendivil or Sebastian Martinez
 
 ## PROJECT STRUCTURE
