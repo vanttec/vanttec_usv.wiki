@@ -240,11 +240,11 @@ Comment before class only if it not descriptive
 
        @brief:
 
-       @param:   a[in]:  describe 
+       @param:   a:  describe 
 
-                 b[out]: describe
+                 b: describe
  
-       @return
+       @return:
       ---------------------------------------------------------
     '''
 
