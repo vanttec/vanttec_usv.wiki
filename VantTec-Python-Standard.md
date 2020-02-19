@@ -77,7 +77,13 @@ However, there could be some exceptions, like when dealing with ROS Topics, path
               - student_loan_interest)
 
 ### Blank Lines
-* **Surround top-level function and class definitions with two blank lines. (IMPORTANT!)**
+* **Surround top-level function and class definitions a blank line and adding #Class/Function definition. (IMPORTANT!)**
+         #1 blank line
+         #Class definition
+         class myClass:
+           
+               def __init__(self):
+         
 * Method definitions inside a class are surrounded by a single blank line.
 * Extra blank lines may be used (sparingly) to separate groups of related functions. Blank lines may be omitted between a bunch of related one-liners (e.g. a set of dummy implementations).
 * Use blank lines in functions, sparingly, to indicate logical sections.
