@@ -80,8 +80,12 @@ However, there could be some exceptions, like when dealing with ROS Topics, path
 * **Surround top-level function and class definitions a blank line and adding #Class/Function definition. (IMPORTANT!)**
         
     #1 blank line
+
     #Class definition
+
      class myClass:
+           
+           #Blank line
            
            def __init__(self):
          
