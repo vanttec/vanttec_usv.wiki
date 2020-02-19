@@ -79,15 +79,15 @@ However, there could be some exceptions, like when dealing with ROS Topics, path
 ### Blank Lines
 * **Surround top-level function and class definitions a blank line and adding #Class/Function definition. (IMPORTANT!)**
         
-    #1 blank line
+       #1 blank line
 
-    #Class definition
+       #Class definition
 
-     class myClass:
+        class myClass:
            
-           #Blank line
+              #Blank line
            
-           def __init__(self):
+              def __init__(self):
          
 * Method definitions inside a class are surrounded by a single blank line.
 * Extra blank lines may be used (sparingly) to separate groups of related functions. Blank lines may be omitted between a bunch of related one-liners (e.g. a set of dummy implementations).
@@ -130,7 +130,7 @@ Files using ASCII (in Python 2) or UTF-8 (in Python 3) should not have an encodi
 ***
 
 ## String quotes
-In Python, double-quoted strings and single-quoted strings are the same, however, double quotes will only be used when dealing with paths and topics (ROS).
+In Python, double-quoted strings and single-quoted strings are the same, however, double quotes will only be used when dealing with paths and topics (ROS), even though, there could be a few exceptions.
 
 ***
 
