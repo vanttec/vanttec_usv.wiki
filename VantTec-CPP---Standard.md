@@ -19,10 +19,14 @@ Every cpp project must have the next file structure:
 
 ## Object Oriented Programming Code Structure
 
-Class methods are declared and developed on the same header file.
-
-* main.cpp
+Class folder 
 * class.h
+* class.cpp
+* CMakeLists.txt
+* README.md
+* readme folder
+   *test_folder
+    *class_test.cpp
 
 The #define Guard
 All header files should have #define guards to prevent multiple inclusion. Always use the next format: 
@@ -211,11 +215,9 @@ Comments at the beginning of files
 ### Class Comments
 Comment before class only if it not descriptive
 
-### Functions Comments
+### Functions Comments only on header file
  
       /*
-
-      @name:
 
       @brief:
 
@@ -227,9 +229,13 @@ Comment before class only if it not descriptive
 
       */
 
+
+Empty Lines between code blocks
+
+
 Other conveniences and notes 
 
-Number of characters per line : 80
+Number of characters per line: 80
 
 ***
 
